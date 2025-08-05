@@ -1,0 +1,18 @@
+2025-08-05 11:05:39,733 - model_building - DEBUG - Parameters retrieved from params.yaml
+2025-08-05 11:05:39,749 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv with shape (4152, 36)
+2025-08-05 11:05:39,749 - model_building - DEBUG - Initializing RandomForest model with parameters: {'n_estimators': 22, 'random_state': 2}
+2025-08-05 11:05:39,749 - model_building - DEBUG - Model training started with 4152 samples
+2025-08-05 11:05:39,879 - model_building - DEBUG - Model training completed
+2025-08-05 11:05:39,882 - model_building - DEBUG - Model saved to models/model.pkl
+2025-08-05 11:25:01,098 - model_building - DEBUG - Parameters retrieved from params.yaml
+2025-08-05 11:25:01,120 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv with shape (3907, 31)
+2025-08-05 11:25:01,120 - model_building - DEBUG - Initializing RandomForest model with parameters: {'n_estimators': 20, 'random_state': 2}
+2025-08-05 11:25:01,120 - model_building - DEBUG - Model training started with 3907 samples
+2025-08-05 11:25:01,202 - model_building - DEBUG - Model training completed
+2025-08-05 11:25:01,202 - model_building - DEBUG - Model saved to models/model.pkl
+2025-08-05 11:27:03,940 - model_building - DEBUG - Parameters retrieved from params.yaml
+2025-08-05 11:27:03,972 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv with shape (3654, 41)
+2025-08-05 11:27:03,975 - model_building - DEBUG - Initializing RandomForest model with parameters: {'n_estimators': 25, 'random_state': 2}
+2025-08-05 11:27:03,976 - model_building - DEBUG - Model training started with 3654 samples
+2025-08-05 11:27:04,235 - model_building - DEBUG - Model training completed
+2025-08-05 11:27:04,240 - model_building - DEBUG - Model saved to models/model.pkl

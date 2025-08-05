@@ -1,0 +1,30 @@
+2025-08-05 11:05:12,378 - data_preprocessing - DEBUG - Data loaded properly
+2025-08-05 11:05:12,378 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-05 11:05:12,380 - data_preprocessing - DEBUG - Target column encoded
+2025-08-05 11:05:12,410 - data_preprocessing - DEBUG - Duplicates removed
+2025-08-05 11:05:28,858 - data_preprocessing - DEBUG - Text column transformed
+2025-08-05 11:05:28,858 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-05 11:05:28,858 - data_preprocessing - DEBUG - Target column encoded
+2025-08-05 11:05:28,858 - data_preprocessing - DEBUG - Duplicates removed
+2025-08-05 11:05:33,449 - data_preprocessing - DEBUG - Text column transformed
+2025-08-05 11:05:33,467 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
+2025-08-05 11:24:33,938 - data_preprocessing - DEBUG - Data loaded properly
+2025-08-05 11:24:33,938 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-05 11:24:33,938 - data_preprocessing - DEBUG - Target column encoded
+2025-08-05 11:24:33,945 - data_preprocessing - DEBUG - Duplicates removed
+2025-08-05 11:24:49,590 - data_preprocessing - DEBUG - Text column transformed
+2025-08-05 11:24:49,590 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-05 11:24:49,590 - data_preprocessing - DEBUG - Target column encoded
+2025-08-05 11:24:49,590 - data_preprocessing - DEBUG - Duplicates removed
+2025-08-05 11:24:55,177 - data_preprocessing - DEBUG - Text column transformed
+2025-08-05 11:24:55,204 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
+2025-08-05 11:26:31,641 - data_preprocessing - DEBUG - Data loaded properly
+2025-08-05 11:26:31,642 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-05 11:26:31,643 - data_preprocessing - DEBUG - Target column encoded
+2025-08-05 11:26:31,647 - data_preprocessing - DEBUG - Duplicates removed
+2025-08-05 11:26:48,407 - data_preprocessing - DEBUG - Text column transformed
+2025-08-05 11:26:48,407 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-05 11:26:48,408 - data_preprocessing - DEBUG - Target column encoded
+2025-08-05 11:26:48,409 - data_preprocessing - DEBUG - Duplicates removed
+2025-08-05 11:26:57,333 - data_preprocessing - DEBUG - Text column transformed
+2025-08-05 11:26:57,382 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
